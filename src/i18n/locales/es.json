@@ -1,367 +1,396 @@
 {
-  "languages": "ES",
-  "navbar": {
+  "navigation": {
     "home": "Inicio",
-    "service": "Servicios",
-    "ourteam": "Nuestro equipo",
-    "legalassistance": "Asistencia legal",
+    "services": "Servicios",
+    "team": "Nuestro equipo",
+    "legalAssistance": "Asistencia legal",
     "contact": "Contacto",
-    "appoitmentbtn": "Reserve su cita"
+    "bookAppointment": "Reserve su cita"
+  },
+  "common": {
+    "readMore": "Leér mas"
   },
   "home": {
-    "welcome": "Bienvenidos",
-    "canadaimmigration": "Inmigración Canadá",
-    "welcomeulli1": "Expertos en inmigración Canada a tu servicio",
-    "welcomeulli2": "Atención personalizada, preparados para acompañarte en tu proceso",
-    "welcomeulli3": "A un click de hacer realidad tus sueños"
-  },
-  "service": {
-    "title": "Servicios",
-    "readmore":"Leér mas",
-    "touristvisa": {
-      "title": "Visa de turismo",
-      "subtitleh2": "Visa de turista a canadá",
-      "subtitleh2p": "Si estás planeando visitar Canadá con fines turísticos, es importante obtener la visa de turista correspondiente antes de tu viaje. A continuación, te proporcionamos información clave para facilitar el proceso.",
-      "requireh2": "Requisitos para la Visa de Turista",
-      "require1li": "Formulario de solicitud completado",
-      "require2li": "Pasaporte válido con una vigencia mínima de seis meses",
-      "require3li": "Fotos recientes tipo pasaporte",
-      "require4li": "Prueba de fondos suficientes para cubrir los gastos durante tu estadia",
-      "require5li": "Reserva de vuelo de regreso",
-      "require6li": "Carta de invitación, si es aplicable",
-      "txtp": "Finalmente, es importante mencionar que el gobierno canadiense ofrece a los graduados de este país (dependiendo del tipo de estudios realizados) una oportunidad de empleo de hasta tres años, así como la posibilidad de obtener la Residencia Permanente y, posteriormente, la ciudadanía canadiense.",
-      "processrequire": "Proceso de Solicitud",
-      "txtp2": "",
-      "processrequire1lo": "Completa el formulario de solicitud en línea en el sitio web oficial de inmigración de Canadá.",
-      "processrequire2lo": "Adjunta todos los documentos requeridos, incluyendo el comprobante de pago de la tarifa de solicitud.",
-      "processrequire3lo": "Realiza el pago de la tarifa de solicitud.",
-      "processrequire4lo": "Espera la revisión y procesamiento de tu solicitud por parte de las autoridades canadienses.",
-      "processrequire5lo": "",
-      "processrequire6lo": "",
-      "processrequire7lo": "",
-      "processrequire8lo": "",
-      "processrequire9lo": "",
-      "processrequire10lo": "",
-      "processrequire11lo": "",
-      "processrequirep": "Nuestra Firma MV Immigration Canada está altamente capacitada y legalmente autorizada para representar en este tipo de procesos a las personas que quieran solicitar una visa de turista para Canadá. Contáctenos para obtener más información sobre el proceso de solicitud de visa de turista para Canadá",
-      "processrequirebr": "No dudes en consultarnos"
-      
-    },
-    "studypermit": {
-      "title": "Permiso de estudios",
-      "subtitleh2": "Permiso de estudios",
-      "subtitleh2p": "Desde hace muchos años, Canadá ha sido elegida como una de las mejores ciudades del mundo para estudiar; de hecho, algunas de las más prestigiosas universidades del mundo se encuentran en este maravilloso país. Canadá alberga más de 300 000 estudiantes extranjeros y las razones son más que obvias.",
-      "requireh2": "Ventajas",
-      "require1li": "La educación es de primera calidad; un graduado en este país tendrá mayor oportunidad profesional en Canadá así como en el extranjero;",
-      "require2li": "Un graduado en este país tendrá mayor oportunidad profesional en Canadá, así como en el extranjero",
-      "require3li": "Es un país multicultural que permite al estudiante enriquecerse, relacionándose con personas de diferentes países y culturas;",
-      "require4li": "La calidad de vida en este país es extraordinaria y los índices de seguridad son los más altos del mundo;",
-      "require5li": "Los costos de vida y de estudios son bastante abordables que en otros países desarrollados y, muchas veces, que en los países de origen del estudiante extranjero;",
-      "require6li": "Finalmente, es importante mencionar que el gobierno canadiense ofrece a los graduados en este país (dependiendo de tipo de estudios realizados) una oportunidad de empleo de hasta tres años, así como la posibilidad de adquirir la Residencia Permanente y, posteriormente, la ciudadanía canadiense",
-      "processrequire": "Proceso de solicitud:",
-      "txtp2": "El proceso para obtener un permiso de estudio en Canadá, generalmente, sigue varias etapas, dependiendo la duración del tiempo de estudios, el tipo de programa a seguir, la provincia en la que se realizarán los estudios, si se postula desde el extranjero o desde el interior de Canadá, entre otras variables. A continuación, les proporcionamos una guía general de las etapas comunes en el proceso de solicitud de un permiso de estudios para Canadá:",
-      "processrequire1lo": "Admisión a una institución educativa designada en Canadá;",
-      "processrequire2lo": "Carta de aceptación de la institucion educativa;",
-      "processrequire3lo": "Creación de una cuenta en línea;",
-      "processrequire4lo": "Pagar gastos administrativos de gobiernos;",
-      "processrequire5lo": "Presentar la solicitud de demanda de permiso de estudios;",
-      "processrequire6lo": "Examen médico y prueba de antecedentes Penales, si el ministerio de inmigración canadiense lo exige;",
-      "processrequire7lo": "Revisión y Procesamiento:",
-      "processrequire8lo": "Obtención de la Aprobación:",
-      "processrequire9lo": "Viaje a Canadá:",
-      "processrequire10lo": "Obtención del Permiso de Estudio:",
-      "processrequire11lo": "Nota: Es importante considerar que, si el aplicante desea estudiar en una institución educativa ubicada en la provincia de Quebec, el aplicante deberá obtener la carta de aceptación del ministerio de inmigración de Quebec.",
-      "processrequirep": "Nuestra Firma MV Inmigration Canada está altamente capacitada y legalmente autorizada para representarlo y guiarlo en este tipo de procesos. Lo invitamos a reservar una cita con nosotros a fin de descubrir si usted es elegible para postular a un permiso de estudios para Canadá y explorar las opciones que el programa “Visa de estudios” le ofrece.",
-      "processrequirebr": ""
-    },
-    "workpermit": {
-      "title": "Permiso de trabajo",
-      "subtitleh2": "Permiso de trabajo",
-      "subtitleh2p": "El gobierno canadiense está constantemente en búsqueda de trabajadores extranjeros para completar su cadena de producción y reforzar la mano de obra nacional. Si usted está interesado en venir a trabajar a Canadá, debe saber que, por lo general, usted debe de contar con un permiso de trabajo. Sin embargo,  en algunos casos, usted podría trabajar en Canadá sin necesidad de solicitar un permiso de trabajo.",
-      "requireh2": "Ventajas",
-      "require1li": "Experiencia laboral internacional;",
-      "require2li": "Calidad de vida;",
-      "require3li": "Acceso a beneficios sociales;",
-      "require4li": "Estabilidad política y social;",
-      "require5li": "Educacion de alta calidad para tus Hijos; ",
-      "require6li": "Posibilidad de residencia permanente;",
-      "require7li": "Posibilidad de permiso de trabajo para su Pareja y posibilidad de permiso de estudios para sus hijos;",
-      "txtp": "",
-      "processrequire": "Proceso de Solicitud",
-      "txtp2": "El proceso para obtener un permiso trabajo en Canadá generalmente sigue varias etapas y esto depende de muchos factores como, por ejemplo, el puesto al que postula, los tratados internacionales entre Canadá y el país de origen del aplicante, entre otros factores. A continuación, le proporcionamos una guía general de las etapas comunes en el proceso de solicitud de un permiso de trabajo en Canadá:",
-      "processrequire1lo": "Oferta de Empleo o Acuerdo LMIA (si es necesario):",
-      "processrequire2lo": "Preparación de Documentos:",
-      "processrequire3lo": "Creación de una Cuenta en Línea:",
-      "processrequire4lo": "Pagar las tarifas del gobierno:",
-      "processrequire5lo": "Presentar formalmente la demanda de permiso de trabajo:",
-      "processrequire6lo": "Examen Médico y Prueba de Antecedentes Penales:",
-      "processrequire7lo": "Revisión y Procesamiento:",
-      "processrequire8lo": "Aprobación y obtención del permiso de trabajo:",
-      "processrequire9lo": "Viaje a Canadá:",
-      "processrequire10lo": "",
-      "processrequire11lo": "",
-      "processrequirep": "Nuestra Firma MV Inmigration Canada está altamente capacitada y legalmente autorizada para representar en este tipo de procesos a las personas que quieran venir a trabajar a Canadá y/o a los empleadores que desean contratar un trabajador extranjero. Contáctenos a fin de obtener más información sobre el permiso de trabajo temporal en Canadá. ",
-      "processrequirebr": "No dudes en contactarnos"
-    },
-    "sponsorship": {
-      "title": "Apadrinamiento",
-      "subtitleh2": "Apadrinamiento o reunificación familiar:",
-      "subtitleh2p": "Sabía usted que el gobierno canadiense ofrece numerosas opciones para que los residentes y ciudadanos canadienses puedan reencontrarse con sus seres queridos que aún habitan en el extranjero?.",
-      "subtitleh2p1": " Pues bien, Canadá es uno de los pocos países que se compromete a mantener las familias unidas poniendo en marcha el programa de “REAGRUPAMIENTO FAMILIAR”.",
-      "requireh2": "Ventajas",
-      "require1li": "Reunificación Familiar:",
-      "require2li": "Acceso a Beneficios Sociales:",
-      "require3li": "Oportunidades de Empleo y Educación:",
-      "require4li": " Calidad de Vida:",
-      "require5li": "",
-      "require6li": "",
-      "txtp": "El “REAGRUPAMIENTO FAMILIAR” es un programa que hace posible que un ciudadano o residente canadiense pueda apadrinar a su esposo o esposa, conviviente, hijos a cargo, padres y abuelos para que se establezcan a Canadá, como residentes permanentes. Asimismo, en el caso de padres y abuelos, existe también una vía más rápida para visitar Canadá, a través de la Súper Visa.",
-      "processrequire": "- Proceso de Solicitud:",
-      "txtp2": "El proceso para Apadrinar a un miembro de tu familia en Canadá generalmente sigue varias etapas. A continuación, te proporciono una guía general de las etapas comunes en el proceso de solicitud de un Apadrinamiento en Canadá:",
-      "processrequire1lo": "Elegibilidad del Patrocinador:",
-      "processrequire2lo": "Elegibilidad del Apadrinado:",
-      "processrequire3lo": "Compromiso Financiero: ",
-      "processrequire4lo": "Presentación de la solicitud: ",
-      "processrequire5lo": "Evaluación médica y verificación de antecedentes ",
-      "processrequire6lo": "Revisión y procesamiento:",
-      "processrequire7lo": "Decisión y emisión de Visa",
-      "processrequire8lo": "Arribo a Canadá.",
-      "processrequire9lo": "",
-      "processrequire10lo": "",
-      "processrequire11lo": " ",
-      "processrequirep": "Nuestra firma MV Inmigration Canada está altamente capacitada y legalmente autorizada para representarlo frente a las autoridades canadienses en todas las etapas de vuestro proceso migratorio.Contáctenos y obtenga una evaluación gratuita a fin de descubrir cuál opción del programa de “REAGRUPAMIENTO FAMILIAR” es el mejor adaptado a usted. ",
-      "processrequirebr": "No dudes en contactarnos"
-    },
-    "demandpermanentresidence": {
-      "title": "Demanda de residencia permanente",
-      "subtitleh2": "La residencia permanente en Canadá:",
-      "subtitleh2p": "El gobierno canadiense maneja un proceso migratorio basado en “un sistema de puntajes”, esto significa que el candidato será evaluado objetivamente a través de una grilla de cualidades y habilidades con el objetivo de seleccionar el mejor capital humano extranjero. De esta manera, el gobierno federal canadiense y sus gobiernos provinciales y renuevan constantemente sus programas y leyes migratorias para asegurar el éxito del proceso de inmigración. Es por ello que inmigrar a Canadá resulta un proceso algo complejo que demanda una estratégica preparación del perfil del candidato con la finalidad que este pueda calzar perfectamente en dicho “sistema de puntajes”.La firma MV Immigration Canada consiente de esta realidad, considera que “Cada candidato es único” y los proceso de inmigración canadiense son variados y difieren los unos de los otros. Entre los procesos migratorios canadienses, podemos destacar:",
-      "requireh2": "Procesos de Inmigración Permanente",
-      "require1li": "Trabajador calificado permanente",
-      "require2li": "Personas de Negocios",
-      "require3li": "Apadrinamiento",
-      "require4li": "Refugio o Asilo",
-      "require5li": "Ciudadanía",
-      "require6li": "",
-      "txtp": "",
-      "processrequire": "Procesos de Inmigración Temporal",
-      "txtp2": "",
-      "processrequire1lo": "Visa de Turismo",
-      "processrequire2lo": "Visa de Estudios",
-      "processrequire3lo": "Visa de trabajo",
-      "processrequire4lo": " Súper Visa para padres y abuelos",
-      "processrequire5lo": "Visa de Vacaciones - Trabajo (sólo para ciudadanos de ciertos países)",
-      "processrequire6lo": "",
-      "processrequire7lo": "",
-      "processrequire8lo": "",
-      "processrequire9lo": "",
-      "processrequire10lo": "",
-      "processrequire11lo": "",
-      "processrequirep": "Nuestra firma MV Immigration Canada está altamente calificada y legalmente autorizada para representar a personas que desean solicitar una visa de turista para Canadá. Contáctenos para obtener más información sobre el proceso de solicitud de visa de turista para Canadá.",
-      "processrequirebr": "No dudes en contactarnos"
-    },
-    "renewpermanentresidence": {
-      "title": "Renovación de residencia permanente",
-      "subtitleh2": "Renovación de la residencia permanente en canadá:",
-      "subtitleh2p": "La residencia permanente en Canadá generalmente tiene una validez de cinco años, y es responsabilidad del titular asegurarse de mantener su estatus de residente permanente. La renovación de la residencia permanente en Canadá es un proceso mediante el cual los titulares de la residencia permanente pueden extender su estatus antes de que expire..",
-      "requireh2": "Ventajas",
-      "require1li": "Mantenimiento del Estatus:",
-      "require2li": "Continuidad en los Beneficios:",
-      "require3li": "Libertad para Trabajar y Estudiar:",
-      "require4li": "Protección bajo las Leyes Canadienses:",
-      "require5li": "Facilidad para viajar al exterior y regresar a Canadá sin impedimentos migratorios:",
-      "require6li": "",
-      "txtp": "",
-      "processrequire": "Proceso de Solicitud:",
-      "txtp2": "A continuación, te proporciono una guía general de las etapas comunes en el proceso de renovación de la residencia permanente en Canadá:",
-      "processrequire1lo": "Inicio del Proceso con Anticipación:",
-      "processrequire2lo": "Verificación de Elegibilidad:",
-      "processrequire3lo": "Recopilación de Documentos",
-      "processrequire4lo": "Creación de una Cuenta en Línea:",
-      "processrequire5lo": "Presentación de la Solicitud de Renovación:",
-      "processrequire6lo": "Evaluación y Procesamiento:",
-      "processrequire7lo": "Emisión de la Nueva Tarjeta de Residente Permanente:",
-      "processrequire8lo": "",
-      "processrequire9lo": "",
-      "processrequire10lo": "",
-      "processrequire11lo": "",
-      "processrequirep": "Nuestra firma MV Immigration Canada está altamente calificada y legalmente autorizada para representar a personas que desean solicitar una visa de turista para Canadá. Contáctenos para obtener más información sobre el proceso de solicitud de visa de turista para Canadá.",
-      "processrequirebr": "No dudes en contactarnos"
-    },
-    "demandpassportcanadian": {
-      "title": "Solicitud de pasaporte canadiense ",
-      "subtitleh2": "Solicitud de Pasaporte Canadiense:",
-      "subtitleh2p": "El pasaporte canadiense es un documento esencial para los ciudadanos que desean ingresar a otros países y regresar a Canadá. La demanda de un pasaporte canadiense se refiere al proceso mediante el cual los ciudadanos canadienses solicitan o renuevan su pasaporte para poder viajar internacionalmente.",
-      "requireh2": "Ventajas",
-      "require1li": "Facilita los Viajes Internacionales:",
-      "require2li": "Acceso a Servicios Consulares:",
-      "require3li": "Protección y Asistencia:",
-      "require4li": "",
-      "require5li": "",
-      "require6li": "",
-      "txtp": "",
-      "processrequire": "Proceso de Solicitud:",
-      "txtp2": "A continuación, te proporciono una guía general de las etapas comunes en el proceso de Demanda de un Pasaporte Canadiense en Canadá:",
-      "processrequire1lo": "Debes ser ciudadano canadiense para solicitar un pasaporte canadiense",
-      "processrequire2lo": "Ser ciudadano canadiense para solicitar un pasaporte canadiense:",
-      "processrequire3lo": "Verificar de elegibilidad:",
-      "processrequire4lo": "Adjuntar los documentos de identificación:",
-      "processrequire5lo": "Completar el formulario de solicitud:",
-      "processrequire6lo": "Presentar las pruebas de ciudadanía:",
-      "processrequire7lo": "Efectuar el pago de los gastos gubernamentales:",
-      "processrequire8lo": "",
-      "processrequire9lo": "",
-      "processrequire10lo": "",
-      "processrequire11lo": "",
-      "processrequirep": "Nuestra firma MV Immigration Canada está altamente calificada y legalmente autorizada para representar a personas que desean solicitar una visa de turista para Canadá. Contáctenos para obtener más información sobre el proceso de solicitud de visa de turista para Canadá.",
-      "processrequirebr": "No dudes en contactarnos"
-    },
-    "canadiancitizenship": {
-      "title": "Solicitud de ciudadanía canadiense  ",
-      "subtitleh2": "Ciudadanía Canadiense",
-      "subtitleh2p": "Por lo general, para obtener la ciudadanía canadiense, el aplicante debe ser residente permanente y cumplir con el requisito primordial que es el tiempo de residencia permanente y, posteriormente ser convocado para un examen de conocimientos respecto a la historia, valores y principios canadienses y/o para una entrevista, de ser necesario.",
-      "requireh2": "Ventajas",
-      "require1li": "Obtener un pasaporte que le permite viajar sin restricciones y recibir asistencia consular en el extranjero. ",
-      "require2li": "Participar en las elecciones provinciales y federales y tener un impacto directo en la política del país.",
-      "require3li": "Acceso a servicios de salud y otros beneficios sociales.",
-      "require4li": "Acceso a un amplio mercado laboral y posibilidad de trabajar en empleos gubernamentales.",
-      "require5li": "Facilita la reunificación familiar al permitirte patrocinar a familiares.",
-      "require6li": "Obtener una mayor estabilidad en términos de residencia, ya que el ciudadano canadiense no está sujeto a perder tu estatus de inmigrante, como si lo pudiera estar el residente canadiense.",
-      "txtp": "",
-      "processrequire": "",
-      "txtp2": "",
-      "processrequire1lo": "",
-      "processrequire2lo": "",
-      "processrequire3lo": "",
-      "processrequire4lo": "",
-      "processrequire5lo": "",
-      "processrequire6lo": "",
-      "processrequire7lo": "",
-      "processrequire8lo": "",
-      "processrequire9lo": "",
-      "processrequire10lo": "",
-      "processrequire11lo": "",
-      "processrequirep": "",
-      "processrequirebr": ""
-    },
-    "investors": {
-      "title": "Invertir en Canadá",
-      "subtitleh2": "Imigrar como inversionista a Canadá",
-      "subtitleh2p": "Si usted es una persona de negocios, un gestor de empresas o un trabajador autónomo con experiencia y competencia en la gestión de empresa y capital disponible que desea inmigrar a Canadá, el gobierno canadiense y sus gobiernos provinciales le ofrecen la opción de venir a invertir en Canadá y beneficiarse de un proceso de inmigración acelerado a través del programa “PERSONAS DE NEGOCIOS”",
-      "requireh2": "Ventajas:",
-      "require1li": "Estabilidad económica y política: ",
-      "require2li": "Calidad de vida: ",
-      "require3li": "Oportunidades de negocios:",
-      "require4li": "Acceso al mercado norteamericano: ",
-      "require5li": "Diversidad cultural: ",
-      "require6li": "",
-      "txtp": "  ",
-      "processrequire": "Requisitos:",
-      "txtp2": "",
-      "processrequire1lo": "Tener experiencia empresarial: ",
-      "processrequire2lo": "Demostrar Capacidad financiera: ",
-      "processrequire3lo": "Realizar una inversión mínima en Canadá:",
-      "processrequire4lo": "Capacidad de contribuir el desarrollo económico de Canadá:",
-      "processrequire5lo": "",
-      "processrequire6lo": "",
-      "processrequire7lo": "",
-      "processrequire8lo": "",
-      "processrequire9lo": "",
-      "processrequire10lo": "",
-      "processrequire11lo": "",
-      "processrequirep": "Contrate los servicios de profesionales legalmente autorizados y con experiencia en inmigración canadiense. Programe si cita a fin de descubrir y discutir cuáles son las opciones del programa de “PERSONAS DE NEGOCIOS” que están disponibles para usted.",
-      "processrequirebr": ""
+    "hero": {
+      "title": "Bienvenidos",
+      "subtitle": "Inmigración Canadá",
+      "highlights": [
+        "Expertos en inmigración Canada a tu servicio",
+        "Atención personalizada, preparados para acompañarte en tu proceso",
+        "A un click de hacer realidad tus sueños"
+      ]
     }
   },
-  "ourteam": {
+  "services": {
+    "title": "Servicios",
+    "touristVisa": {
+      "title": "Visa de turismo",
+      "heading": "Visa de turista a canadá",
+      "introduction": "Si estás planeando visitar Canadá con fines turísticos, es importante obtener la visa de turista correspondiente antes de tu viaje. A continuación, te proporcionamos información clave para facilitar el proceso.",
+      "requirements": {
+        "title": "Requisitos para la Visa de Turista",
+        "items": [
+          "Formulario de solicitud completado",
+          "Pasaporte válido con una vigencia mínima de seis meses",
+          "Fotos recientes tipo pasaporte",
+          "Prueba de fondos suficientes para cubrir los gastos durante tu estadia",
+          "Reserva de vuelo de regreso",
+          "Carta de invitación, si es aplicable"
+        ]
+      },
+      "applicationProcess": {
+        "title": "Proceso de Solicitud",
+        "description": "",
+        "steps": [
+          "Completa el formulario de solicitud en línea en el sitio web oficial de inmigración de Canadá.",
+          "Adjunta todos los documentos requeridos, incluyendo el comprobante de pago de la tarifa de solicitud.",
+          "Realiza el pago de la tarifa de solicitud.",
+          "Espera la revisión y procesamiento de tu solicitud por parte de las autoridades canadienses."
+        ]
+      },
+      "additionalInformation": "Finalmente, es importante mencionar que el gobierno canadiense ofrece a los graduados de este país (dependiendo del tipo de estudios realizados) una oportunidad de empleo de hasta tres años, así como la posibilidad de obtener la Residencia Permanente y, posteriormente, la ciudadanía canadiense.",
+      "callToAction": {
+        "description": "Nuestra Firma MV Immigration Canada está altamente capacitada y legalmente autorizada para representar en este tipo de procesos a las personas que quieran solicitar una visa de turista para Canadá. Contáctenos para obtener más información sobre el proceso de solicitud de visa de turista para Canadá",
+        "message": "No dudes en consultarnos"
+      }
+    },
+    "studyPermit": {
+      "title": "Permiso de estudios",
+      "heading": "Permiso de estudios",
+      "introduction": "Desde hace muchos años, Canadá ha sido elegida como una de las mejores ciudades del mundo para estudiar; de hecho, algunas de las más prestigiosas universidades del mundo se encuentran en este maravilloso país. Canadá alberga más de 300 000 estudiantes extranjeros y las razones son más que obvias.",
+      "benefits": {
+        "title": "Ventajas",
+        "items": [
+          "La educación es de primera calidad; un graduado en este país tendrá mayor oportunidad profesional en Canadá así como en el extranjero;",
+          "Un graduado en este país tendrá mayor oportunidad profesional en Canadá, así como en el extranjero",
+          "Es un país multicultural que permite al estudiante enriquecerse, relacionándose con personas de diferentes países y culturas;",
+          "La calidad de vida en este país es extraordinaria y los índices de seguridad son los más altos del mundo;",
+          "Los costos de vida y de estudios son bastante abordables que en otros países desarrollados y, muchas veces, que en los países de origen del estudiante extranjero;",
+          "Finalmente, es importante mencionar que el gobierno canadiense ofrece a los graduados en este país (dependiendo de tipo de estudios realizados) una oportunidad de empleo de hasta tres años, así como la posibilidad de adquirir la Residencia Permanente y, posteriormente, la ciudadanía canadiense"
+        ]
+      },
+      "applicationProcess": {
+        "title": "Proceso de solicitud:",
+        "description": "El proceso para obtener un permiso de estudio en Canadá, generalmente, sigue varias etapas, dependiendo la duración del tiempo de estudios, el tipo de programa a seguir, la provincia en la que se realizarán los estudios, si se postula desde el extranjero o desde el interior de Canadá, entre otras variables. A continuación, les proporcionamos una guía general de las etapas comunes en el proceso de solicitud de un permiso de estudios para Canadá:",
+        "steps": [
+          "Admisión a una institución educativa designada en Canadá;",
+          "Carta de aceptación de la institucion educativa;",
+          "Creación de una cuenta en línea;",
+          "Pagar gastos administrativos de gobiernos;",
+          "Presentar la solicitud de demanda de permiso de estudios;",
+          "Examen médico y prueba de antecedentes Penales, si el ministerio de inmigración canadiense lo exige;",
+          "Revisión y Procesamiento:",
+          "Obtención de la Aprobación:",
+          "Viaje a Canadá:",
+          "Obtención del Permiso de Estudio:",
+          "Nota: Es importante considerar que, si el aplicante desea estudiar en una institución educativa ubicada en la provincia de Quebec, el aplicante deberá obtener la carta de aceptación del ministerio de inmigración de Quebec."
+        ]
+      },
+      "additionalInformation": "",
+      "callToAction": {
+        "description": "Nuestra Firma MV Inmigration Canada está altamente capacitada y legalmente autorizada para representarlo y guiarlo en este tipo de procesos. Lo invitamos a reservar una cita con nosotros a fin de descubrir si usted es elegible para postular a un permiso de estudios para Canadá y explorar las opciones que el programa “Visa de estudios” le ofrece.",
+        "message": ""
+      }
+    },
+    "workPermit": {
+      "title": "Permiso de trabajo",
+      "heading": "Permiso de trabajo",
+      "introduction": "El gobierno canadiense está constantemente en búsqueda de trabajadores extranjeros para completar su cadena de producción y reforzar la mano de obra nacional. Si usted está interesado en venir a trabajar a Canadá, debe saber que, por lo general, usted debe de contar con un permiso de trabajo. Sin embargo,  en algunos casos, usted podría trabajar en Canadá sin necesidad de solicitar un permiso de trabajo.",
+      "benefits": {
+        "title": "Ventajas",
+        "items": [
+          "Experiencia laboral internacional;",
+          "Calidad de vida;",
+          "Acceso a beneficios sociales;",
+          "Estabilidad política y social;",
+          "Educacion de alta calidad para tus Hijos;",
+          "Posibilidad de residencia permanente;",
+          "Posibilidad de permiso de trabajo para su Pareja y posibilidad de permiso de estudios para sus hijos;"
+        ]
+      },
+      "applicationProcess": {
+        "title": "Proceso de Solicitud",
+        "description": "El proceso para obtener un permiso trabajo en Canadá generalmente sigue varias etapas y esto depende de muchos factores como, por ejemplo, el puesto al que postula, los tratados internacionales entre Canadá y el país de origen del aplicante, entre otros factores. A continuación, le proporcionamos una guía general de las etapas comunes en el proceso de solicitud de un permiso de trabajo en Canadá:",
+        "steps": [
+          "Oferta de Empleo o Acuerdo LMIA (si es necesario):",
+          "Preparación de Documentos:",
+          "Creación de una Cuenta en Línea:",
+          "Pagar las tarifas del gobierno:",
+          "Presentar formalmente la demanda de permiso de trabajo:",
+          "Examen Médico y Prueba de Antecedentes Penales:",
+          "Revisión y Procesamiento:",
+          "Aprobación y obtención del permiso de trabajo:",
+          "Viaje a Canadá:"
+        ]
+      },
+      "additionalInformation": "",
+      "callToAction": {
+        "description": "Nuestra Firma MV Inmigration Canada está altamente capacitada y legalmente autorizada para representar en este tipo de procesos a las personas que quieran venir a trabajar a Canadá y/o a los empleadores que desean contratar un trabajador extranjero. Contáctenos a fin de obtener más información sobre el permiso de trabajo temporal en Canadá.",
+        "message": "No dudes en contactarnos"
+      }
+    },
+    "familySponsorship": {
+      "title": "Apadrinamiento",
+      "heading": "Apadrinamiento o reunificación familiar:",
+      "introduction": "Sabía usted que el gobierno canadiense ofrece numerosas opciones para que los residentes y ciudadanos canadienses puedan reencontrarse con sus seres queridos que aún habitan en el extranjero?.\n\nPues bien, Canadá es uno de los pocos países que se compromete a mantener las familias unidas poniendo en marcha el programa de “REAGRUPAMIENTO FAMILIAR”.",
+      "benefits": {
+        "title": "Ventajas",
+        "items": [
+          "Reunificación Familiar:",
+          "Acceso a Beneficios Sociales:",
+          "Oportunidades de Empleo y Educación:",
+          "Calidad de Vida:"
+        ]
+      },
+      "applicationProcess": {
+        "title": "- Proceso de Solicitud:",
+        "description": "El proceso para Apadrinar a un miembro de tu familia en Canadá generalmente sigue varias etapas. A continuación, te proporciono una guía general de las etapas comunes en el proceso de solicitud de un Apadrinamiento en Canadá:",
+        "steps": [
+          "Elegibilidad del Patrocinador:",
+          "Elegibilidad del Apadrinado:",
+          "Compromiso Financiero:",
+          "Presentación de la solicitud:",
+          "Evaluación médica y verificación de antecedentes",
+          "Revisión y procesamiento:",
+          "Decisión y emisión de Visa",
+          "Arribo a Canadá."
+        ]
+      },
+      "additionalInformation": "El “REAGRUPAMIENTO FAMILIAR” es un programa que hace posible que un ciudadano o residente canadiense pueda apadrinar a su esposo o esposa, conviviente, hijos a cargo, padres y abuelos para que se establezcan a Canadá, como residentes permanentes. Asimismo, en el caso de padres y abuelos, existe también una vía más rápida para visitar Canadá, a través de la Súper Visa.",
+      "callToAction": {
+        "description": "Nuestra firma MV Inmigration Canada está altamente capacitada y legalmente autorizada para representarlo frente a las autoridades canadienses en todas las etapas de vuestro proceso migratorio.Contáctenos y obtenga una evaluación gratuita a fin de descubrir cuál opción del programa de “REAGRUPAMIENTO FAMILIAR” es el mejor adaptado a usted.",
+        "message": "No dudes en contactarnos"
+      }
+    },
+    "permanentResidence": {
+      "title": "Demanda de residencia permanente",
+      "heading": "La residencia permanente en Canadá:",
+      "introduction": "El gobierno canadiense maneja un proceso migratorio basado en “un sistema de puntajes”, esto significa que el candidato será evaluado objetivamente a través de una grilla de cualidades y habilidades con el objetivo de seleccionar el mejor capital humano extranjero. De esta manera, el gobierno federal canadiense y sus gobiernos provinciales y renuevan constantemente sus programas y leyes migratorias para asegurar el éxito del proceso de inmigración. Es por ello que inmigrar a Canadá resulta un proceso algo complejo que demanda una estratégica preparación del perfil del candidato con la finalidad que este pueda calzar perfectamente en dicho “sistema de puntajes”.La firma MV Immigration Canada consiente de esta realidad, considera que “Cada candidato es único” y los proceso de inmigración canadiense son variados y difieren los unos de los otros. Entre los procesos migratorios canadienses, podemos destacar:",
+      "permanentImmigrationPrograms": {
+        "title": "Procesos de Inmigración Permanente",
+        "items": [
+          "Trabajador calificado permanente",
+          "Personas de Negocios",
+          "Apadrinamiento",
+          "Refugio o Asilo",
+          "Ciudadanía"
+        ]
+      },
+      "temporaryImmigrationPrograms": {
+        "title": "Procesos de Inmigración Temporal",
+        "items": [
+          "Visa de Turismo",
+          "Visa de Estudios",
+          "Visa de trabajo",
+          "Súper Visa para padres y abuelos",
+          "Visa de Vacaciones - Trabajo (sólo para ciudadanos de ciertos países)"
+        ]
+      },
+      "additionalInformation": "",
+      "callToAction": {
+        "description": "Nuestra firma MV Immigration Canada está altamente calificada y legalmente autorizada para representar a personas que desean solicitar una visa de turista para Canadá. Contáctenos para obtener más información sobre el proceso de solicitud de visa de turista para Canadá.",
+        "message": "No dudes en contactarnos"
+      }
+    },
+    "permanentResidentCardRenewal": {
+      "title": "Renovación de residencia permanente",
+      "heading": "Renovación de la residencia permanente en canadá:",
+      "introduction": "La residencia permanente en Canadá generalmente tiene una validez de cinco años, y es responsabilidad del titular asegurarse de mantener su estatus de residente permanente. La renovación de la residencia permanente en Canadá es un proceso mediante el cual los titulares de la residencia permanente pueden extender su estatus antes de que expire..",
+      "benefits": {
+        "title": "Ventajas",
+        "items": [
+          "Mantenimiento del Estatus:",
+          "Continuidad en los Beneficios:",
+          "Libertad para Trabajar y Estudiar:",
+          "Protección bajo las Leyes Canadienses:",
+          "Facilidad para viajar al exterior y regresar a Canadá sin impedimentos migratorios:"
+        ]
+      },
+      "applicationProcess": {
+        "title": "Proceso de Solicitud:",
+        "description": "A continuación, te proporciono una guía general de las etapas comunes en el proceso de renovación de la residencia permanente en Canadá:",
+        "steps": [
+          "Inicio del Proceso con Anticipación:",
+          "Verificación de Elegibilidad:",
+          "Recopilación de Documentos",
+          "Creación de una Cuenta en Línea:",
+          "Presentación de la Solicitud de Renovación:",
+          "Evaluación y Procesamiento:",
+          "Emisión de la Nueva Tarjeta de Residente Permanente:"
+        ]
+      },
+      "additionalInformation": "",
+      "callToAction": {
+        "description": "Nuestra firma MV Immigration Canada está altamente calificada y legalmente autorizada para representar a personas que desean solicitar una visa de turista para Canadá. Contáctenos para obtener más información sobre el proceso de solicitud de visa de turista para Canadá.",
+        "message": "No dudes en contactarnos"
+      }
+    },
+    "canadianPassport": {
+      "title": "Solicitud de pasaporte canadiense",
+      "heading": "Solicitud de Pasaporte Canadiense:",
+      "introduction": "El pasaporte canadiense es un documento esencial para los ciudadanos que desean ingresar a otros países y regresar a Canadá. La demanda de un pasaporte canadiense se refiere al proceso mediante el cual los ciudadanos canadienses solicitan o renuevan su pasaporte para poder viajar internacionalmente.",
+      "benefits": {
+        "title": "Ventajas",
+        "items": [
+          "Facilita los Viajes Internacionales:",
+          "Acceso a Servicios Consulares:",
+          "Protección y Asistencia:"
+        ]
+      },
+      "applicationProcess": {
+        "title": "Proceso de Solicitud:",
+        "description": "A continuación, te proporciono una guía general de las etapas comunes en el proceso de Demanda de un Pasaporte Canadiense en Canadá:",
+        "steps": [
+          "Debes ser ciudadano canadiense para solicitar un pasaporte canadiense",
+          "Ser ciudadano canadiense para solicitar un pasaporte canadiense:",
+          "Verificar de elegibilidad:",
+          "Adjuntar los documentos de identificación:",
+          "Completar el formulario de solicitud:",
+          "Presentar las pruebas de ciudadanía:",
+          "Efectuar el pago de los gastos gubernamentales:"
+        ]
+      },
+      "additionalInformation": "",
+      "callToAction": {
+        "description": "Nuestra firma MV Immigration Canada está altamente calificada y legalmente autorizada para representar a personas que desean solicitar una visa de turista para Canadá. Contáctenos para obtener más información sobre el proceso de solicitud de visa de turista para Canadá.",
+        "message": "No dudes en contactarnos"
+      }
+    },
+    "canadianCitizenship": {
+      "title": "Solicitud de ciudadanía canadiense",
+      "heading": "Ciudadanía Canadiense",
+      "introduction": "Por lo general, para obtener la ciudadanía canadiense, el aplicante debe ser residente permanente y cumplir con el requisito primordial que es el tiempo de residencia permanente y, posteriormente ser convocado para un examen de conocimientos respecto a la historia, valores y principios canadienses y/o para una entrevista, de ser necesario.",
+      "benefits": {
+        "title": "Ventajas",
+        "items": [
+          "Obtener un pasaporte que le permite viajar sin restricciones y recibir asistencia consular en el extranjero.",
+          "Participar en las elecciones provinciales y federales y tener un impacto directo en la política del país.",
+          "Acceso a servicios de salud y otros beneficios sociales.",
+          "Acceso a un amplio mercado laboral y posibilidad de trabajar en empleos gubernamentales.",
+          "Facilita la reunificación familiar al permitirte patrocinar a familiares.",
+          "Obtener una mayor estabilidad en términos de residencia, ya que el ciudadano canadiense no está sujeto a perder tu estatus de inmigrante, como si lo pudiera estar el residente canadiense."
+        ]
+      },
+      "applicationProcess": {
+        "title": "",
+        "description": "",
+        "steps": []
+      },
+      "additionalInformation": "",
+      "callToAction": {
+        "description": "",
+        "message": ""
+      }
+    },
+    "businessImmigration": {
+      "title": "Invertir en Canadá",
+      "heading": "Imigrar como inversionista a Canadá",
+      "introduction": "Si usted es una persona de negocios, un gestor de empresas o un trabajador autónomo con experiencia y competencia en la gestión de empresa y capital disponible que desea inmigrar a Canadá, el gobierno canadiense y sus gobiernos provinciales le ofrecen la opción de venir a invertir en Canadá y beneficiarse de un proceso de inmigración acelerado a través del programa “PERSONAS DE NEGOCIOS”",
+      "benefits": {
+        "title": "Ventajas:",
+        "items": [
+          "Estabilidad económica y política:",
+          "Calidad de vida:",
+          "Oportunidades de negocios:",
+          "Acceso al mercado norteamericano:",
+          "Diversidad cultural:"
+        ]
+      },
+      "requirements": {
+        "title": "Requisitos:",
+        "items": [
+          "Tener experiencia empresarial:",
+          "Demostrar Capacidad financiera:",
+          "Realizar una inversión mínima en Canadá:",
+          "Capacidad de contribuir el desarrollo económico de Canadá:"
+        ]
+      },
+      "additionalInformation": "",
+      "callToAction": {
+        "description": "Contrate los servicios de profesionales legalmente autorizados y con experiencia en inmigración canadiense. Programe si cita a fin de descubrir y discutir cuáles son las opciones del programa de “PERSONAS DE NEGOCIOS” que están disponibles para usted.",
+        "message": ""
+      }
+    }
+  },
+  "team": {
     "title": "nuestro equipo",
     "summary": "La Firma MV Inmigration Canada ha sido fundada con un espíritu innovador, honesto, responsable y sensible a la necesidad y realidad de cada uno de sus patrocinados. Canadá ocupa el puesto número uno en el ranking de destinos a visitar, según el más prestigioso diario norteamericano 'The New York Times', y el segundo lugar del ranking de los mejores lugares para vivir, según la cadena CNN. Por esas y muchas otras razones, cada año, Canadá recibe miles de nuevos inmigrantes y visitantes. Canadá es un país muy agradable e interesante para descubrir, visitar y, porqué no, inmigrar. Lo invitamos a vivir una experiencia inolvidable visitando o inmigrando a este maravilloso país. Nuestra firma está legalmente autorizada y altamente preparada, sobre la base de una estrategia inteligente y reflexiva, para hacer realidad vuestro proyecto migratorio. Basado en los principios de integridad y honestidad, la Firma MV Inmigration Canada le ofrece una asesoría profesional garantizada y de primera calidad en idioma Español, Inglés y Francés.",
-    "mariettavalderrama": {
+    "mariettaValderrama": {
       "summary": "Fundadora de MV Immigration Canada, es Abogada especializada en Derecho Internacional Público y Derecho de la Inmigración Canadiense y Norteamericana.",
-      "summaryweb": "https://maritavalderrama.org",
-      "img": "src-marieta",
-      "titleh2": "Licenciada Marietta Valderrama",
-      "pdescription1": "Fundadora de MV Immigration Canada,es abogada especializada en derecho internacional público y derecho de la inmigración canadiense y norteamericana.",
-      "pdescription2": "Con estudios en derecho en Canadá en la universidad de McGill y en la universidad de Québec en montréal, ella cuenta además con estudios de maestría en derecho notarial en la universidad de Sherbrooke",
-      "pdescription3": "La Licenciada Marietta Valderrama es asesora en movilidad internacional para empresas y centros de ayuda para inmigrantes. Además, se ha destacado como conferencista en derechos humanos y libertades del hombre. Las cualidades académicas y profesionales de la Licenciada Marietta Valderrama, le han permitido obtener importantes membresías y, en la actualidad, ella se destaca como: ",
-      "descriptionli1": "Miembro de la Orden de abogados de Quebec C.J.É. No. 224437; ",
-      "descriptionli2": "Miembro del Colegio de abogados de Lima - Perú No. 38822; ",
-      "descriptionli3": "Miembro del consejo regulador para consultantes en inmigración de Canadá No. R523760; ",
-      "descriptionli4": "Miembro del registro de consultantes en inmigración reconocidos en Quebec No. 11664; ",
-      "descriptionli5": "Ministro de Fe para la toma de Declaraciones Juradas, Notificaciones y Certificaciones para Canadá;",
-      "descriptionli6": "La Firma MV Immigration Canada ha sido fundada con un espíritu innovador, honesto, responsable y sensible a la necesidad y realidad de cada uno de sus patrocinados."
+      "professionalTitle": "Licenciada Marietta Valderrama",
+      "biography": [
+        "Fundadora de MV Immigration Canada,es abogada especializada en derecho internacional público y derecho de la inmigración canadiense y norteamericana.",
+        "Con estudios en derecho en Canadá en la universidad de McGill y en la universidad de Québec en montréal, ella cuenta además con estudios de maestría en derecho notarial en la universidad de Sherbrooke",
+        "La Licenciada Marietta Valderrama es asesora en movilidad internacional para empresas y centros de ayuda para inmigrantes. Además, se ha destacado como conferencista en derechos humanos y libertades del hombre. Las cualidades académicas y profesionales de la Licenciada Marietta Valderrama, le han permitido obtener importantes membresías y, en la actualidad, ella se destaca como:"
+      ],
+      "credentials": [
+        "Miembro de la Orden de abogados de Quebec C.J.É. No. 224437;",
+        "Miembro del Colegio de abogados de Lima - Perú No. 38822;",
+        "Miembro del consejo regulador para consultantes en inmigración de Canadá No. R523760;",
+        "Miembro del registro de consultantes en inmigración reconocidos en Quebec No. 11664;",
+        "Ministro de Fe para la toma de Declaraciones Juradas, Notificaciones y Certificaciones para Canadá;",
+        "La Firma MV Immigration Canada ha sido fundada con un espíritu innovador, honesto, responsable y sensible a la necesidad y realidad de cada uno de sus patrocinados."
+      ]
     },
-    "saeedhashemi": {
+    "saeedHashemi": {
       "summary": "El Licenciado Saeed Hashemi, es abogado internacional y miembro de la Société québécoise de droit international y del Consejo Canadiense de derecho internacional.",
-      "summaryweb": "",
-      "img": "src-saeedhashemi",
-      "titleh2": "Licenciado saeed hashemi",
-      "pdescription1": "El Licenciado Saeed Hashemi, es abogado internacional y miembro de la Société québécoise de droit international y del Consejo Canadiense de derecho internacional.",
-      "pdescription2": "El Licenciado Saeed Hashemi, actualmente es miembro del colegio de consultores de inmigración de Canadá (CICC) con número de miembro No.515907; asimismo, es miembro del registrado de consultores acreditados por el Ministerio de Inmigración de Quebec con número de miembro No.12055.",
-      "pdescription3": "",
-      "descriptionli1": "",
-      "descriptionli2": "",
-      "descriptionli3": "",
-      "descriptionli4": "",
-      "descriptionli5": "",
-      "descriptionli6": ""
+      "professionalTitle": "Licenciado saeed hashemi",
+      "biography": [
+        "El Licenciado Saeed Hashemi, es abogado internacional y miembro de la Société québécoise de droit international y del Consejo Canadiense de derecho internacional.",
+        "El Licenciado Saeed Hashemi, actualmente es miembro del colegio de consultores de inmigración de Canadá (CICC) con número de miembro No.515907; asimismo, es miembro del registrado de consultores acreditados por el Ministerio de Inmigración de Quebec con número de miembro No.12055."
+      ],
+      "credentials": []
     },
-    "yajannapupogordon": {
+    "yajannaPupoGordon": {
       "summary": "Licenciada Yajanna Pupo Gordon, gerente general graduada en derecho de la universidad simón bolívár, barranquilla, colombia donde ejerció como abogada durante más de 10 años.",
-      "summaryweb": "",
-      "img": "src-yajannapupogordon",
-      "titleh2": "Licenciada Yajanna Pupo Gordon",
-      "pdescription1": "Licenciada Yajanna Pupo Gordon, gerente general graduada en derecho de la universidad Simón Bolívár, barranquilla, Colombia. ",
-      "pdescription2": "La Lic. Yajanna Pupo Gordon, posée estudios en inmigración canadiense y, actualmente trabaja como directora de la ONG “Maison des nouveaux arrivants” - MANA. En efecto, la Lic. Yajanna Pupo Gordon se encarga de la proporcionar todo tipo de información, asesoramiento y ayuda pertinente a los nuevos inmigrantes.",
-      "pdescription3": "",
-      "descriptionli1": "",
-      "descriptionli2": "",
-      "descriptionli3": "",
-      "descriptionli4": "",
-      "descriptionli5": "",
-      "descriptionli6": ""
+      "professionalTitle": "Licenciada Yajanna Pupo Gordon",
+      "biography": [
+        "Licenciada Yajanna Pupo Gordon, gerente general graduada en derecho de la universidad Simón Bolívár, barranquilla, Colombia.",
+        "La Lic. Yajanna Pupo Gordon, posée estudios en inmigración canadiense y, actualmente trabaja como directora de la ONG “Maison des nouveaux arrivants” - MANA. En efecto, la Lic. Yajanna Pupo Gordon se encarga de la proporcionar todo tipo de información, asesoramiento y ayuda pertinente a los nuevos inmigrantes."
+      ],
+      "credentials": []
     },
-    "boghosmouchlian": {
-      "summary": "Licenciado en administración y finanzas, Boghos Mouchlian tiene Experiencia profesional como asesor de admisiones en una reconocida escuela canadiense. ",
-      "summaryweb": "",
-      "img": "src-boghosmouchlian",
-      "titleh2": "Licenciado Boghos Mouchlian",
-      "pdescription1": "Con estudios de maestría en finanzas en Francia, el Lic. Boghos Mouchlian actualmente cursa estudios superiores en inmigración canadiense en la Universidad de Montreal. ",
-      "pdescription2": "El Lic. Boghos Mouchlian, es un experto en el manejo de las demandas de permisos de estudios, guiando a los futuros estudiantes internacionales, desde la búsqueda de programa de estudios hasta la inscripción en el centro de estudios de vuestra elección",
-      "pdescription3": "",
-      "descriptionli1": "",
-      "descriptionli2": "",
-      "descriptionli3": " ",
-      "descriptionli4": "",
-      "descriptionli5": "",
-      "descriptionli6": ""
+    "boghosMouchlian": {
+      "summary": "Licenciado en administración y finanzas, Boghos Mouchlian tiene Experiencia profesional como asesor de admisiones en una reconocida escuela canadiense.",
+      "professionalTitle": "Licenciado Boghos Mouchlian",
+      "biography": [
+        "Con estudios de maestría en finanzas en Francia, el Lic. Boghos Mouchlian actualmente cursa estudios superiores en inmigración canadiense en la Universidad de Montreal.",
+        "El Lic. Boghos Mouchlian, es un experto en el manejo de las demandas de permisos de estudios, guiando a los futuros estudiantes internacionales, desde la búsqueda de programa de estudios hasta la inscripción en el centro de estudios de vuestra elección"
+      ],
+      "credentials": []
     }
   },
-  "legalassistance": {
+  "legalAssistance": {
     "title": "Asistencia Legal",
-    "ptext": "Si usted presentó vuestra demanda de visa sin asesoría o mal asesorado, corre el riesgo de recibir una negación de vuestra candidatura y muchas veces, dependiendo de la gravedad del error, podría hasta ser prohibido temporalmente de presentar algún tipo de demanda de inmigración. En esos casos, nuestra Firma MV Inmigration Canada está altamente capacitada y legalmente autorizada para asesorarlo y representarlo en este tipo de procesos y, así remediar esos errores.  ",
-    "h3text1": "I.- Nuestra asesoría consistiría en:",
-    "li1": "Mejorar estratégicamente vuestro Perfil de Inmigración; ",
-    "li2": "Obtener un Perfil Migratorio exitoso;",
-    "li3": "Obtener asistencia jurídica oportuna; ",
-    "li4": "Cambiar de programa de estudios;",
-    "li5": "Recuperar el estatus perdido;",
-    "li6": "Entre otras recomendaciones oportunas;",
-
-
-    "h3text2": "II.- Estoy en canadá y me gustaría",
-    "li7": "Renovar o prolongar mi visa de turista",
-    "li8": "Cambiar de programa de estudios",
-    "li9": "Obtener mi Residencia Permanente",
-    "li10": "Renovar mi carta de Residencia Permanente",
-    "li11": "Obtener la Ciudadanía Canadiense",
-    "li12": "Obtener el Pasaporte Canadiense",
-    "li13": "Renovar o prolongar mi Permiso de Estudios. ",
-    "h3text3":"Contáctenos y reserve su cita a fin de obtener más información y asesoría oportuna y especializada."
-    
+    "introduction": "Si usted presentó vuestra demanda de visa sin asesoría o mal asesorado, corre el riesgo de recibir una negación de vuestra candidatura y muchas veces, dependiendo de la gravedad del error, podría hasta ser prohibido temporalmente de presentar algún tipo de demanda de inmigración. En esos casos, nuestra Firma MV Inmigration Canada está altamente capacitada y legalmente autorizada para asesorarlo y representarlo en este tipo de procesos y, así remediar esos errores.",
+    "advice": {
+      "title": "I.- Nuestra asesoría consistiría en:",
+      "items": [
+        "Mejorar estratégicamente vuestro Perfil de Inmigración;",
+        "Obtener un Perfil Migratorio exitoso;",
+        "Obtener asistencia jurídica oportuna;",
+        "Cambiar de programa de estudios;",
+        "Recuperar el estatus perdido;",
+        "Entre otras recomendaciones oportunas;"
+      ]
+    },
+    "inCanada": {
+      "title": "II.- Estoy en canadá y me gustaría",
+      "items": [
+        "Renovar o prolongar mi visa de turista",
+        "Cambiar de programa de estudios",
+        "Obtener mi Residencia Permanente",
+        "Renovar mi carta de Residencia Permanente",
+        "Obtener la Ciudadanía Canadiense",
+        "Obtener el Pasaporte Canadiense",
+        "Renovar o prolongar mi Permiso de Estudios."
+      ]
+    },
+    "callToAction": "Contáctenos y reserve su cita a fin de obtener más información y asesoría oportuna y especializada."
   },
   "contact": {
     "title": "contacto",
-    "text": "contáctame utilizando el siguiente enlace"
-  }
+    "description": "contáctame utilizando el siguiente enlace"
+  },
+  "footer": {}
 }

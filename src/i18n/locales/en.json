@@ -1,360 +1,396 @@
 {
-  "languages": "EN",
-  "navbar": {
+  "navigation": {
     "home": "Home",
-    "service": "Service",
-    "ourteam": "Our team",
-    "legalassistance": "Legal assistance",
+    "services": "Service",
+    "team": "Our team",
+    "legalAssistance": "Legal assistance",
     "contact": "Contact",
-    "appoitmentbtn": "Appointment"
+    "bookAppointment": "Appointment"
+  },
+  "common": {
+    "readMore": "Read more"
   },
   "home": {
-    "welcome": "Welcome",
-    "canadaimmigration": "Canadian Immigration",
-    "welcomeulli1": "Experts in Canadian immigration at your service",
-    "welcomeulli2": "Personalized attention, ready to accompany you in your process",
-    "welcomeulli3": "One click away from making your dreams come true"
+    "hero": {
+      "title": "Welcome",
+      "subtitle": "Canadian Immigration",
+      "highlights": [
+        "Experts in Canadian immigration at your service",
+        "Personalized attention, ready to accompany you in your process",
+        "One click away from making your dreams come true"
+      ]
+    }
   },
-  "service": {
+  "services": {
     "title": "Services",
-    "readmore": "Read more",
-    "touristvisa": {
+    "touristVisa": {
       "title": "Tourist Visa",
-      "subtitleh2": "Tourist Visa for Canada",
-      "subtitleh2p": "If you are planning to visit Canada for tourist purposes, it is important to obtain the corresponding tourist visa before your trip. Below, we provide key information to facilitate the process.",
-      "requireh2": "Requirements for Tourist Visa",
-      "require1li": "Completed application form.",
-      "require2li": "Valid passport with a minimum validity of six months.",
-      "require3li": "Recent passport-sized photos.",
-      "require4li": "Proof of sufficient funds to cover expenses during your stay.",
-      "require5li": "Return flight reservation.",
-      "require6li": "Invitation letter, if applicable.",
-      "txtp": "Finally, it is important to mention that the Canadian government offers graduates of this country (depending on the type of studies undertaken) an employment opportunity for up to three years, as well as the possibility of obtaining Permanent Residence and, subsequently, Canadian citizenship.",
-      "processrequire": "Application Process",
-      "txtp2": "",
-      "processrequire1lo": "Complete the online application form on the official Canadian immigration website..",
-      "processrequire2lo": "Attach all required documents, including proof of payment of the application fee.",
-      "processrequire3lo": "Make payment of the application fee.",
-      "processrequire4lo": "Wait for the review and processing of your application by Canadian authorities.",
-      "processrequire5lo": "",
-      "processrequire6lo": "",
-      "processrequire7lo": "",
-      "processrequire8lo": "",
-      "processrequire9lo": "",
-      "processrequire10lo": "",
-      "processrequire11lo": "",
-      "processrequirep": "Our firm, MV Immigration Canada, is highly qualified and legally authorized to represent individuals who wish to apply for a tourist visa to Canada. Contact us for more information on the tourist visa application process for Canada",
-      "processrequirebr": "Feel free to reach out to us."
+      "heading": "Tourist Visa for Canada",
+      "introduction": "If you are planning to visit Canada for tourist purposes, it is important to obtain the corresponding tourist visa before your trip. Below, we provide key information to facilitate the process.",
+      "requirements": {
+        "title": "Requirements for Tourist Visa",
+        "items": [
+          "Completed application form.",
+          "Valid passport with a minimum validity of six months.",
+          "Recent passport-sized photos.",
+          "Proof of sufficient funds to cover expenses during your stay.",
+          "Return flight reservation.",
+          "Invitation letter, if applicable."
+        ]
+      },
+      "applicationProcess": {
+        "title": "Application Process",
+        "description": "",
+        "steps": [
+          "Complete the online application form on the official Canadian immigration website..",
+          "Attach all required documents, including proof of payment of the application fee.",
+          "Make payment of the application fee.",
+          "Wait for the review and processing of your application by Canadian authorities."
+        ]
+      },
+      "additionalInformation": "Finally, it is important to mention that the Canadian government offers graduates of this country (depending on the type of studies undertaken) an employment opportunity for up to three years, as well as the possibility of obtaining Permanent Residence and, subsequently, Canadian citizenship.",
+      "callToAction": {
+        "description": "Our firm, MV Immigration Canada, is highly qualified and legally authorized to represent individuals who wish to apply for a tourist visa to Canada. Contact us for more information on the tourist visa application process for Canada",
+        "message": "Feel free to reach out to us."
+      }
     },
-    "studypermit": {
+    "studyPermit": {
       "title": "Study Permit",
-      "subtitleh2": "Study Permit",
-      "subtitleh2p": "For many years, Canada has been chosen as one of the best cities in the world for studying; in fact, some of the most prestigious universities in the world are located in this wonderful country. Canada hosts over 300,000 foreign students, and the reasons are more than obvious.",
-      "requireh2": "Advantages",
-      "require1li": "Education is of top quality; a graduate in this country will have greater professional opportunities in Canada and abroad;",
-      "require2li": "A graduate in this country will have greater professional opportunities in Canada, as well as abroad",
-      "require3li": "It is a multicultural country that allows the student to enrich themselves by interacting with people from different countries and cultures;",
-      "require4li": "The quality of life in this country is extraordinary, and safety indices are the highest in the world;",
-      "require5li": "The cost of living and studying is quite affordable compared to other developed countries and, often, compared to the home countries of foreign students;",
-      "require6li": "Finally, it is important to mention that the Canadian government offers graduates in this country (depending on the type of studies undertaken) an employment opportunity for up to three years, as well as the possibility of obtaining Permanent Residence and, subsequently, Canadian citizenship.",
-      "processrequire": "Application Process:",
-      "txtp2": "The process to obtain a study permit in Canada generally follows several stages, depending on the length of time of study, the type of program to follow, the province in which the studies will be carried out, whether you apply from abroad or from the interior of Canada, among other variables. Below we provide a general guide to the common stages in the process of applying for a study permit for Canada:",
-      "processrequire1lo": "Admission to a designated educational institution in Canada;",
-      "processrequire2lo": "Acceptance letter from the educational institution.",
-      "processrequire3lo": "Creation of an online account;",
-      "processrequire4lo": "Payment of government administrative fees;",
-      "processrequire5lo": "Submission of the study permit application;",
-      "processrequire6lo": "Medical examination and criminal background check, if required by the Canadian immigration ministry;",
-      "processrequire7lo": "Review and Processing;",
-      "processrequire8lo": "Obtaining Approval;",
-      "processrequire9lo": "Travel to Canada;",
-      "processrequire10lo": "Obtaining the Study Permit;",
-      "processrequire11lo": "",
-      "processrequirep": "Our firm, MV Immigration Canada, is highly qualified and legally authorized to represent and guide you in this type of process. We invite you to book an appointment with us to discover if you are eligible to apply for a study permit for Canada and explore the options that the 'Study Visa' program offers.",
-      "processrequirebr": ""
+      "heading": "Study Permit",
+      "introduction": "For many years, Canada has been chosen as one of the best cities in the world for studying; in fact, some of the most prestigious universities in the world are located in this wonderful country. Canada hosts over 300,000 foreign students, and the reasons are more than obvious.",
+      "benefits": {
+        "title": "Advantages",
+        "items": [
+          "Education is of top quality; a graduate in this country will have greater professional opportunities in Canada and abroad;",
+          "A graduate in this country will have greater professional opportunities in Canada, as well as abroad",
+          "It is a multicultural country that allows the student to enrich themselves by interacting with people from different countries and cultures;",
+          "The quality of life in this country is extraordinary, and safety indices are the highest in the world;",
+          "The cost of living and studying is quite affordable compared to other developed countries and, often, compared to the home countries of foreign students;",
+          "Finally, it is important to mention that the Canadian government offers graduates in this country (depending on the type of studies undertaken) an employment opportunity for up to three years, as well as the possibility of obtaining Permanent Residence and, subsequently, Canadian citizenship."
+        ]
+      },
+      "applicationProcess": {
+        "title": "Application Process:",
+        "description": "The process to obtain a study permit in Canada generally follows several stages, depending on the length of time of study, the type of program to follow, the province in which the studies will be carried out, whether you apply from abroad or from the interior of Canada, among other variables. Below we provide a general guide to the common stages in the process of applying for a study permit for Canada:",
+        "steps": [
+          "Admission to a designated educational institution in Canada;",
+          "Acceptance letter from the educational institution.",
+          "Creation of an online account;",
+          "Payment of government administrative fees;",
+          "Submission of the study permit application;",
+          "Medical examination and criminal background check, if required by the Canadian immigration ministry;",
+          "Review and Processing;",
+          "Obtaining Approval;",
+          "Travel to Canada;",
+          "Obtaining the Study Permit;"
+        ]
+      },
+      "additionalInformation": "",
+      "callToAction": {
+        "description": "Our firm, MV Immigration Canada, is highly qualified and legally authorized to represent and guide you in this type of process. We invite you to book an appointment with us to discover if you are eligible to apply for a study permit for Canada and explore the options that the 'Study Visa' program offers.",
+        "message": ""
+      }
     },
-    "workpermit": {
+    "workPermit": {
       "title": "Work Permit",
-      "subtitleh2": "Work Permit",
-      "subtitleh2p": "The Canadian government is constantly seeking foreign workers to complete its production chain and strengthen the national workforce. If you are interested in coming to work in Canada, you should know that generally, you need to have a work permit. However, in some cases, you might work in Canada without needing to apply for a work permit.",
-      "requireh2": "Advantages",
-      "require1li": "International work experience;",
-      "require2li": "Quality of life;",
-      "require3li": "Access to social benefits;",
-      "require4li": "Political and social stability;",
-      "require5li": "High-quality education for your children;",
-      "require6li": "Possibility of permanent residence;",
-      "require7li": "Possibility of a work permit for your spouse and the possibility of study permits for your children;",
-      "txtp": "",
-      "processrequire": "Application Process",
-      "txtp2": "The process to obtain a work permit in Canada generally follows several stages and this depends on many factors such as, for example, the position you are applying for, international treaties between Canada and the applicant's country of origin, among other factors. Below we provide a general guide to the common stages in the process of applying for a work permit in Canada:",
-      "processrequire1lo": "Job Offer or Labour Market Impact Assessment (if necessary):",
-      "processrequire2lo": "Document Preparation:",
-      "processrequire3lo": "Creation of an Online Account:",
-      "processrequire4lo": "Pay government fees:",
-      "processrequire5lo": "Formally present the work permit application:",
-      "processrequire6lo": "Medical Examination and Criminal Background Check:",
-      "processrequire7lo": "Review and Processing:",
-      "processrequire8lo": "Approval and obtaining a work permit:",
-      "processrequire9lo": "Obtaining the Work Permit:",
-      "processrequire10lo": "Travel to Canada:",
-      "processrequire11lo": "-------",
-      "processrequirep": "Our firm, MV Immigration Canada, is highly qualified and legally authorized to represent individuals who want to come to work in Canada and/or employers who wish to hire a foreign worker. Contact us for more information on temporary work permits in Canada.",
-      "processrequirebr": "Feel free to contact us"
+      "heading": "Work Permit",
+      "introduction": "The Canadian government is constantly seeking foreign workers to complete its production chain and strengthen the national workforce. If you are interested in coming to work in Canada, you should know that generally, you need to have a work permit. However, in some cases, you might work in Canada without needing to apply for a work permit.",
+      "benefits": {
+        "title": "Advantages",
+        "items": [
+          "International work experience;",
+          "Quality of life;",
+          "Access to social benefits;",
+          "Political and social stability;",
+          "High-quality education for your children;",
+          "Possibility of permanent residence;",
+          "Possibility of a work permit for your spouse and the possibility of study permits for your children;"
+        ]
+      },
+      "applicationProcess": {
+        "title": "Application Process",
+        "description": "The process to obtain a work permit in Canada generally follows several stages and this depends on many factors such as, for example, the position you are applying for, international treaties between Canada and the applicant's country of origin, among other factors. Below we provide a general guide to the common stages in the process of applying for a work permit in Canada:",
+        "steps": [
+          "Job Offer or Labour Market Impact Assessment (if necessary):",
+          "Document Preparation:",
+          "Creation of an Online Account:",
+          "Pay government fees:",
+          "Formally present the work permit application:",
+          "Medical Examination and Criminal Background Check:",
+          "Review and Processing:",
+          "Approval and obtaining a work permit:",
+          "Obtaining the Work Permit:",
+          "Travel to Canada:"
+        ]
+      },
+      "additionalInformation": "",
+      "callToAction": {
+        "description": "Our firm, MV Immigration Canada, is highly qualified and legally authorized to represent individuals who want to come to work in Canada and/or employers who wish to hire a foreign worker. Contact us for more information on temporary work permits in Canada.",
+        "message": "Feel free to contact us"
+      }
     },
-    "sponsorship": {
+    "familySponsorship": {
       "title": "Sponsorship",
-      "subtitleh2": "Sponsorship or Family Reunification:",
-      "subtitleh2p": "Did you know that the Canadian government offers numerous options for residents and Canadian citizens to reunite with their loved ones still living abroad? Well, Canada is one of the few countries committed to keeping families together by implementing the 'FAMILY REUNIFICATION' program.",
-      "requireh2": "Advantages",
-      "require1li": "Family Reunification;",
-      "require2li": "Access to Social Benefits;",
-      "require3li": "Opportunities for Employment and Education;",
-      "require4li": "Quality of Life;",
-      "require5li": "",
-      "require6li": "",
-      "txtp": "The 'FAMILY REUNIFICATION' is a program that enables a Canadian citizen or resident to sponsor their spouse, common-law partner, dependent children, parents, and grandparents to settle in Canada as permanent residents. Additionally, in the case of parents and grandparents, there is also a faster way to visit Canada through the Super Visa.",
-      "processrequire": "- Application Process:",
-      "txtp2": "The process to sponsor a family member in Canada generally follows several stages. Below, I provide you with a general guide to the common stages in the application process for sponsorship in Canada:",
-      "processrequire1lo": "Sponsor Eligibility:",
-      "processrequire2lo": "Sponsored Person Eligibility:",
-      "processrequire3lo": "Financial Commitment: ",
-      "processrequire4lo": "Submission of Application: ",
-      "processrequire5lo": "Medical Evaluation and Background Check ",
-      "processrequire6lo": "Review and Processing:",
-      "processrequire7lo": "Decision and Visa Issuance",
-      "processrequire8lo": "Arrival in Canada.",
-      "processrequire9lo": "",
-      "processrequire10lo": "",
-      "processrequire11lo": "",
-      "processrequirep": "Our firm, MV Immigration Canada, is highly qualified and legally authorized to represent you before Canadian authorities at all stages of your migration process. Contact us and get a free assessment to discover which option of the 'FAMILY REUNIFICATION' program is best suited to you.",
-      "processrequirebr": "Feel free to contact us"
+      "heading": "Sponsorship or Family Reunification:",
+      "introduction": "Did you know that the Canadian government offers numerous options for residents and Canadian citizens to reunite with their loved ones still living abroad? Well, Canada is one of the few countries committed to keeping families together by implementing the 'FAMILY REUNIFICATION' program.",
+      "benefits": {
+        "title": "Advantages",
+        "items": [
+          "Family Reunification;",
+          "Access to Social Benefits;",
+          "Opportunities for Employment and Education;",
+          "Quality of Life;"
+        ]
+      },
+      "applicationProcess": {
+        "title": "- Application Process:",
+        "description": "The process to sponsor a family member in Canada generally follows several stages. Below, I provide you with a general guide to the common stages in the application process for sponsorship in Canada:",
+        "steps": [
+          "Sponsor Eligibility:",
+          "Sponsored Person Eligibility:",
+          "Financial Commitment: ",
+          "Submission of Application: ",
+          "Medical Evaluation and Background Check ",
+          "Review and Processing:",
+          "Decision and Visa Issuance",
+          "Arrival in Canada."
+        ]
+      },
+      "additionalInformation": "The 'FAMILY REUNIFICATION' is a program that enables a Canadian citizen or resident to sponsor their spouse, common-law partner, dependent children, parents, and grandparents to settle in Canada as permanent residents. Additionally, in the case of parents and grandparents, there is also a faster way to visit Canada through the Super Visa.",
+      "callToAction": {
+        "description": "Our firm, MV Immigration Canada, is highly qualified and legally authorized to represent you before Canadian authorities at all stages of your migration process. Contact us and get a free assessment to discover which option of the 'FAMILY REUNIFICATION' program is best suited to you.",
+        "message": "Feel free to contact us"
+      }
     },
-    "demandpermanentresidence": {
+    "permanentResidence": {
       "title": "Permanent Residence Application",
-      "subtitleh2": "Permanent Residence in Canada:",
-      "subtitleh2p": "The Canadian government operates an immigration process based on a 'points system,' meaning that the candidate will be objectively assessed through a grid of skills and qualities to select the best foreign human capital. Thus, the Canadian federal government and its provincial governments continually update their immigration programs and laws to ensure the success of the immigration process. Immigrating to Canada is therefore a somewhat complex process that requires a strategic preparation of the candidate's profile so that it can fit perfectly into this “points system”.  MV Immigration Canada, aware of this reality, believes that “Every candidate is unique,” and Canadian immigration processes are varied and differ from one another. Among the Canadian immigration processes, we can highlight:",
-      "requireh2": "Permanent Immigration Processes",
-      "require1li": "Permanent Skilled Worker",
-      "require2li": "Business Individuals",
-      "require3li": "Sponsorship",
-      "require4li": "Refugees or Asylum",
-      "require5li": "Citizenship",
-      "require6li": "",
-      "txtp": "",
-      "processrequire": "Temporary Immigration Processes",
-      "txtp2": "",
-      "processrequire1lo": "Tourist Visa",
-      "processrequire2lo": "Study Visa",
-      "processrequire3lo": "Work Visa",
-      "processrequire4lo": "Super Visa for Parents and Grandparents",
-      "processrequire5lo": "Working Holiday Visa (only for citizens of certain countries)",
-      "processrequire6lo": "",
-      "processrequire7lo": "",
-      "processrequire8lo": "",
-      "processrequire9lo": "",
-      "processrequire10lo": "",
-      "processrequire11lo": "",
-      "processrequirep": "Our firm, MV Immigration Canada, is highly qualified and legally authorized to represent individuals who want to apply for a tourist visa to Canada. Contact us for more information on the tourist visa application process for Canada.",
-      "processrequirebr": "Feel free to contact us"
+      "heading": "Permanent Residence in Canada:",
+      "introduction": "The Canadian government operates an immigration process based on a 'points system,' meaning that the candidate will be objectively assessed through a grid of skills and qualities to select the best foreign human capital. Thus, the Canadian federal government and its provincial governments continually update their immigration programs and laws to ensure the success of the immigration process. Immigrating to Canada is therefore a somewhat complex process that requires a strategic preparation of the candidate's profile so that it can fit perfectly into this “points system”.  MV Immigration Canada, aware of this reality, believes that “Every candidate is unique,” and Canadian immigration processes are varied and differ from one another. Among the Canadian immigration processes, we can highlight:",
+      "permanentImmigrationPrograms": {
+        "title": "Permanent Immigration Processes",
+        "items": [
+          "Permanent Skilled Worker",
+          "Business Individuals",
+          "Sponsorship",
+          "Refugees or Asylum",
+          "Citizenship"
+        ]
+      },
+      "temporaryImmigrationPrograms": {
+        "title": "Temporary Immigration Processes",
+        "items": [
+          "Tourist Visa",
+          "Study Visa",
+          "Work Visa",
+          "Super Visa for Parents and Grandparents",
+          "Working Holiday Visa (only for citizens of certain countries)"
+        ]
+      },
+      "additionalInformation": "",
+      "callToAction": {
+        "description": "Our firm, MV Immigration Canada, is highly qualified and legally authorized to represent individuals who want to apply for a tourist visa to Canada. Contact us for more information on the tourist visa application process for Canada.",
+        "message": "Feel free to contact us"
+      }
     },
-    "renewpermanentresidence": {
+    "permanentResidentCardRenewal": {
       "title": "Renewal of Permanent Residence",
-      "subtitleh2": "Renewal of Permanent Residence in Canada:",
-      "subtitleh2p": "Permanent residency in Canada is generally valid for five years, and it is the holder's responsibility to ensure they maintain their permanent resident status. Renewal of permanent residence in Canada is a process through which permanent residence holders can extend their status before it expires.",
-      "requireh2": "Advantages",
-      "require1li": "Maintenance of Status:",
-      "require2li": "Continuity in Benefits:",
-      "require3li": "Freedom to Work and Study:",
-      "require4li": "Protection under Canadian Laws:",
-      "require5li": "Ease of traveling abroad and returning to Canada without immigration impediments",
-      "require6li": "",
-      "txtp": "",
-      "processrequire": "Application Process:",
-      "txtp2": "Below, I provide you with a general guide to the common stages in the process of renewal of permanent residence in Canada:",
-      "processrequire1lo": "Start the Process in Advance:",
-      "processrequire2lo": "Eligibility Verification:",
-      "processrequire3lo": "Document Collection",
-      "processrequire4lo": "Creation of an Online Account:",
-      "processrequire5lo": "Submission of the Renewal Application:",
-      "processrequire6lo": "Evaluation and Processing:",
-      "processrequire7lo": "Issuance of the New Permanent Resident Card:",
-      "processrequire8lo": "",
-      "processrequire9lo": "",
-      "processrequire10lo": "",
-      "processrequire11lo": "",
-      "processrequirep": "Our firm, MV Immigration Canada, is highly qualified and legally authorized to represent individuals who want to apply for permanent residence in Canada. Contact us for more information on the permanent residence application process for Canada.",
-      "processrequirebr": "Feel free to contact us"
+      "heading": "Renewal of Permanent Residence in Canada:",
+      "introduction": "Permanent residency in Canada is generally valid for five years, and it is the holder's responsibility to ensure they maintain their permanent resident status. Renewal of permanent residence in Canada is a process through which permanent residence holders can extend their status before it expires.",
+      "benefits": {
+        "title": "Advantages",
+        "items": [
+          "Maintenance of Status:",
+          "Continuity in Benefits:",
+          "Freedom to Work and Study:",
+          "Protection under Canadian Laws:",
+          "Ease of traveling abroad and returning to Canada without immigration impediments"
+        ]
+      },
+      "applicationProcess": {
+        "title": "Application Process:",
+        "description": "Below, I provide you with a general guide to the common stages in the process of renewal of permanent residence in Canada:",
+        "steps": [
+          "Start the Process in Advance:",
+          "Eligibility Verification:",
+          "Document Collection",
+          "Creation of an Online Account:",
+          "Submission of the Renewal Application:",
+          "Evaluation and Processing:",
+          "Issuance of the New Permanent Resident Card:"
+        ]
+      },
+      "additionalInformation": "",
+      "callToAction": {
+        "description": "Our firm, MV Immigration Canada, is highly qualified and legally authorized to represent individuals who want to apply for permanent residence in Canada. Contact us for more information on the permanent residence application process for Canada.",
+        "message": "Feel free to contact us"
+      }
     },
-    "demandpassportcanadian": {
+    "canadianPassport": {
       "title": "Canadian Passport Application",
-      "subtitleh2": "Canadian Passport Application:",
-      "subtitleh2p": "The demand for a Canadian passport refers to the process by which Canadian citizens apply for or renew their passport to travel internationally.",
-      "requireh2": "Advantages",
-      "require1li": "Facilitates International Travel:",
-      "require2li": "Access to Consular Services:",
-      "require3li": "Protection and Assistance:",
-      "require4li": "",
-      "require5li": "",
-      "require6li": "",
-      "txtp": "",
-      "processrequire": "Application Process:",
-      "txtp2": "Below, I provide you with a general guide to the common stages in the process of Canadian Passport Application in Canada:",
-      "processrequire1lo": "You must be a Canadian citizen to apply for a Canadian passport.",
-      "processrequire2lo": "Being a Canadian citizen to apply for a Canadian passport:",
-      "processrequire3lo": "Verify eligibility:",
-      "processrequire4lo": "Attach identification documents:",
-      "processrequire5lo": "Complete the application form:",
-      "processrequire6lo": "Submit proof of citizenship:",
-      "processrequire7lo": "Pay government fees:",
-      "processrequire8lo": "",
-      "processrequire9lo": "",
-      "processrequire10lo": "",
-      "processrequire11lo": "",
-      "processrequirep": "Our firm, MV Immigration Canada, is highly qualified and legally authorized to represent individuals who want to apply for permanent residence in Canada. Contact us for more information on the permanent residence application process for Canada.",
-      "processrequirebr": "Feel free to contact us"
+      "heading": "Canadian Passport Application:",
+      "introduction": "The demand for a Canadian passport refers to the process by which Canadian citizens apply for or renew their passport to travel internationally.",
+      "benefits": {
+        "title": "Advantages",
+        "items": [
+          "Facilitates International Travel:",
+          "Access to Consular Services:",
+          "Protection and Assistance:"
+        ]
+      },
+      "applicationProcess": {
+        "title": "Application Process:",
+        "description": "Below, I provide you with a general guide to the common stages in the process of Canadian Passport Application in Canada:",
+        "steps": [
+          "You must be a Canadian citizen to apply for a Canadian passport.",
+          "Being a Canadian citizen to apply for a Canadian passport:",
+          "Verify eligibility:",
+          "Attach identification documents:",
+          "Complete the application form:",
+          "Submit proof of citizenship:",
+          "Pay government fees:"
+        ]
+      },
+      "additionalInformation": "",
+      "callToAction": {
+        "description": "Our firm, MV Immigration Canada, is highly qualified and legally authorized to represent individuals who want to apply for permanent residence in Canada. Contact us for more information on the permanent residence application process for Canada.",
+        "message": "Feel free to contact us"
+      }
     },
-    "canadiancitizenship": {
+    "canadianCitizenship": {
       "title": "Canadian Citizenship Application",
-      "subtitleh2": "Canadian Citizenship",
-      "subtitleh2p": "Generally, to obtain Canadian citizenship, the applicant must be a permanent resident and meet the primary requirement, which is the period of permanent residence, and subsequently be summoned for a knowledge test about Canadian history, values, and principles and/or for an interview if necessary.",
-      "requireh2": "Advantages",
-      "require1li": "Obtain a passport that allows you to travel without restrictions and receive consular assistance abroad.",
-      "require2li": "Participate in provincial and federal elections and have a direct impact on the country's politics.",
-      "require3li": "Access to healthcare services and other social benefits.",
-      "require4li": "Access to a broad job market and the possibility to work in government positions.",
-      "require5li": "Facilitate family reunification by allowing you to sponsor family members.",
-      "require6li": "Gain greater stability in terms of residence, as Canadian citizens are not subject to losing their immigrant status, unlike permanent residents.",
-      "txtp": "",
-      "processrequire": "",
-      "txtp2": "",
-      "processrequire1lo": "",
-      "processrequire2lo": "",
-      "processrequire3lo": "",
-      "processrequire4lo": "",
-      "processrequire5lo": "",
-      "processrequire6lo": "",
-      "processrequire7lo": "",
-      "processrequire8lo": "",
-      "processrequire9lo": "",
-      "processrequire10lo": "",
-      "processrequire11lo": "",
-      "processrequirep": "",
-      "processrequirebr": ""
+      "heading": "Canadian Citizenship",
+      "introduction": "Generally, to obtain Canadian citizenship, the applicant must be a permanent resident and meet the primary requirement, which is the period of permanent residence, and subsequently be summoned for a knowledge test about Canadian history, values, and principles and/or for an interview if necessary.",
+      "benefits": {
+        "title": "Advantages",
+        "items": [
+          "Obtain a passport that allows you to travel without restrictions and receive consular assistance abroad.",
+          "Participate in provincial and federal elections and have a direct impact on the country's politics.",
+          "Access to healthcare services and other social benefits.",
+          "Access to a broad job market and the possibility to work in government positions.",
+          "Facilitate family reunification by allowing you to sponsor family members.",
+          "Gain greater stability in terms of residence, as Canadian citizens are not subject to losing their immigrant status, unlike permanent residents."
+        ]
+      },
+      "applicationProcess": {
+        "title": "",
+        "description": "",
+        "steps": []
+      },
+      "additionalInformation": "",
+      "callToAction": {
+        "description": "",
+        "message": ""
+      }
     },
-    "investors": {
+    "businessImmigration": {
       "title": "Investing in Canada",
-      "subtitleh2": "Immigrating as an Investor to Canada",
-      "subtitleh2p": "If you are a businessperson, a company manager, or a self-employed worker with experience and expertise in business management and available capital who wishes to immigrate to Canada, the Canadian government and its provincial governments offer you the option to come and invest in Canada and benefit from an accelerated immigration process through the 'BUSINESS PEOPLE' program.",
-      "requireh2": "Advantages:",
-      "require1li": "Economic and political stability: ",
-      "require2li": "Quality of life: ",
-      "require3li": "Business opportunities:",
-      "require4li": "Access to the North American market: ",
-      "require5li": "Cultural diversity: ",
-      "require6li": "",
-      "txtp": "  ",
-      "processrequire": "Requirements:",
-      "txtp2": "",
-      "processrequire1lo": "Have business experience: ",
-      "processrequire2lo": "Demonstrate financial capacity: ",
-      "processrequire3lo": "Make a minimum investment in Canada:",
-      "processrequire4lo": "Ability to contribute to Canada's economic development:",
-      "processrequire7lo": "",
-      "processrequire8lo": "",
-      "processrequire9lo": "",
-      "processrequire10lo": "",
-      "processrequire11lo": "",
-      "processrequirep": "Hire the services of legally authorized and experienced professionals in Canadian immigration. Schedule an appointment to discover and discuss the options of the 'BUSINESS PEOPLE' program available to you.",
-      "processrequirebr": ""
+      "heading": "Immigrating as an Investor to Canada",
+      "introduction": "If you are a businessperson, a company manager, or a self-employed worker with experience and expertise in business management and available capital who wishes to immigrate to Canada, the Canadian government and its provincial governments offer you the option to come and invest in Canada and benefit from an accelerated immigration process through the 'BUSINESS PEOPLE' program.",
+      "benefits": {
+        "title": "Advantages:",
+        "items": [
+          "Economic and political stability: ",
+          "Quality of life: ",
+          "Business opportunities:",
+          "Access to the North American market: ",
+          "Cultural diversity: "
+        ]
+      },
+      "requirements": {
+        "title": "Requirements:",
+        "items": [
+          "Have business experience: ",
+          "Demonstrate financial capacity: ",
+          "Make a minimum investment in Canada:",
+          "Ability to contribute to Canada's economic development:"
+        ]
+      },
+      "additionalInformation": "",
+      "callToAction": {
+        "description": "Hire the services of legally authorized and experienced professionals in Canadian immigration. Schedule an appointment to discover and discuss the options of the 'BUSINESS PEOPLE' program available to you.",
+        "message": ""
+      }
     }
   },
-  "ourteam": {
+  "team": {
     "title": "Our Team",
-    "summary":"MV Inmigration Canada was founded with an innovative, honest, responsible spirit, and is sensitive to the needs and realities of each of its clients. Canada ranks number one among travel destinations according to the prestigious American newspaper 'The New York Times' and second among the best places to live, according to CNN. For these and many other reasons, Canada welcomes thousands of new immigrants and visitors every year.  Canada is a very pleasant and interesting country to discover, visit, and, why not, to immigrate to. We invite you to live an unforgettable experience by visiting or immigrating to this wonderful country. Our firm is legally authorized and highly prepared, based on a smart and thoughtful strategy, to make your immigration project a reality. Based on the principles of integrity and honesty, MV Inmigration Canada offers professional, guaranteed, and top-quality advice in Spanish, English, and French.",
-    "mariettavalderrama": {
+    "summary": "MV Inmigration Canada was founded with an innovative, honest, responsible spirit, and is sensitive to the needs and realities of each of its clients. Canada ranks number one among travel destinations according to the prestigious American newspaper 'The New York Times' and second among the best places to live, according to CNN. For these and many other reasons, Canada welcomes thousands of new immigrants and visitors every year.  Canada is a very pleasant and interesting country to discover, visit, and, why not, to immigrate to. We invite you to live an unforgettable experience by visiting or immigrating to this wonderful country. Our firm is legally authorized and highly prepared, based on a smart and thoughtful strategy, to make your immigration project a reality. Based on the principles of integrity and honesty, MV Inmigration Canada offers professional, guaranteed, and top-quality advice in Spanish, English, and French.",
+    "mariettaValderrama": {
       "summary": "Founder of MV Immigration Canada, specialized lawyer in Public International Law and Canadian and North American Immigration Law.",
-      "summaryweb": "https://maritavalderrama.org",
-      "img": "src-marieta",
-      "titleh2": "Ms. Marietta Valderrama, Attorney-at-Law",
-      "pdescription1": "Founder of MV Immigration Canada, specialized lawyer in Public International Law and Canadian and North American Immigration Law.",
-      "pdescription2": "With legal studies in Canada at McGill University and the University of Quebec in Montreal, she also holds a master's degree in notarial law from the University of Sherbrooke.",
-      "pdescription3": "Licenciada Marietta Valderrama is an international mobility advisor for companies and immigrant assistance centers. She has also excelled as a lecturer on human rights and freedoms. Her academic and professional qualities have allowed Licenciada Marietta Valderrama to obtain important memberships, and she currently stands out as:",
-      "descriptionli1": "Member of the Quebec Bar C.J.É. No. 224437;",
-      "descriptionli2": "Member of the Lima Bar - Peru No. 38822;",
-      "descriptionli3": "Member of the Regulatory Council for Immigration Consultants of Canada No. R523760;",
-      "descriptionli4": "Member of the registry of recognized immigration consultants in Quebec No. 11664;",
-      "descriptionli5": "Minister of Faith for the taking of sworn statements, notifications, and certifications for Canada;",
-      "descriptionli6": "The MV Immigration Canada firm has been founded with an innovative, honest, responsible, and sensitive spirit to the needs and reality of each of its sponsored individuals."
+      "professionalTitle": "Ms. Marietta Valderrama, Attorney-at-Law",
+      "biography": [
+        "Founder of MV Immigration Canada, specialized lawyer in Public International Law and Canadian and North American Immigration Law.",
+        "With legal studies in Canada at McGill University and the University of Quebec in Montreal, she also holds a master's degree in notarial law from the University of Sherbrooke.",
+        "Licenciada Marietta Valderrama is an international mobility advisor for companies and immigrant assistance centers. She has also excelled as a lecturer on human rights and freedoms. Her academic and professional qualities have allowed Licenciada Marietta Valderrama to obtain important memberships, and she currently stands out as:"
+      ],
+      "credentials": [
+        "Member of the Quebec Bar C.J.É. No. 224437;",
+        "Member of the Lima Bar - Peru No. 38822;",
+        "Member of the Regulatory Council for Immigration Consultants of Canada No. R523760;",
+        "Member of the registry of recognized immigration consultants in Quebec No. 11664;",
+        "Minister of Faith for the taking of sworn statements, notifications, and certifications for Canada;",
+        "The MV Immigration Canada firm has been founded with an innovative, honest, responsible, and sensitive spirit to the needs and reality of each of its sponsored individuals."
+      ]
     },
-    "saeedhashemi": {
+    "saeedHashemi": {
       "summary": "Lawyer Saeed Hashemi is an international lawyer and a member of the Société québécoise de droit international and the Canadian Council on International Law.",
-      "summaryweb": "",
-      "img": "src-saeedhashemi",
-      "titleh2": "Saeed Hashemi, Attorney-at-Law",
-      "pdescription1": "Lawyer Saeed Hashemi is an international lawyer and a member of the Société québécoise de droit international and the Canadian Council on International Law.",
-      "pdescription2": "Lawyer Saeed Hashemi is currently a member of the Canadian Immigration Consultants Council (CICC) with membership number 515907; he is also a member of the Registered Consultants list accredited by the Ministry of Immigration of Quebec with membership number 12055.",
-      "pdescription3": "",
-      "descriptionli1": "",
-      "descriptionli2": "",
-      "descriptionli3": "",
-      "descriptionli4": "",
-      "descriptionli5": "",
-      "descriptionli6": ""
+      "professionalTitle": "Saeed Hashemi, Attorney-at-Law",
+      "biography": [
+        "Lawyer Saeed Hashemi is an international lawyer and a member of the Société québécoise de droit international and the Canadian Council on International Law.",
+        "Lawyer Saeed Hashemi is currently a member of the Canadian Immigration Consultants Council (CICC) with membership number 515907; he is also a member of the Registered Consultants list accredited by the Ministry of Immigration of Quebec with membership number 12055."
+      ],
+      "credentials": []
     },
-    "yajannapupogordon": {
+    "yajannaPupoGordon": {
       "summary": "Lawyer Yajanna Pupo Gordon, general manager graduated in law from Simón Bolívar University, Barranquilla, Colombia, where she practiced as a lawyer for over 10 years.",
-      "summaryweb": "",
-      "img": "src-yajannapupogordon",
-      "titleh2": "Ms. Yajanna Pupo Gordon, Attorney-at-Law",
-      "pdescription1": "Lawyer Yajanna Pupo Gordon, general manager graduated in law from Simón Bolívar University, Barranquilla, Colombia.",
-      "pdescription2": "Lawyer Yajanna Pupo Gordon has studies in Canadian immigration and currently works as the director of the NGO 'Maison des nouveaux arrivants' - MANA. In fact, Attorney Yajanna Pupo Gordon is responsible for providing all kinds of information, advice, and relevant assistance to new immigrants.",
-      "pdescription3": "",
-      "descriptionli1": "",
-      "descriptionli2": "",
-      "descriptionli3": "",
-      "descriptionli4": "",
-      "descriptionli5": "",
-      "descriptionli6": ""
+      "professionalTitle": "Ms. Yajanna Pupo Gordon, Attorney-at-Law",
+      "biography": [
+        "Lawyer Yajanna Pupo Gordon, general manager graduated in law from Simón Bolívar University, Barranquilla, Colombia.",
+        "Lawyer Yajanna Pupo Gordon has studies in Canadian immigration and currently works as the director of the NGO 'Maison des nouveaux arrivants' - MANA. In fact, Attorney Yajanna Pupo Gordon is responsible for providing all kinds of information, advice, and relevant assistance to new immigrants."
+      ],
+      "credentials": []
     },
-    "boghosmouchlian": {
+    "boghosMouchlian": {
       "summary": "Bachelor in Administration and Finance, Boghos Mouchlian has professional experience as an admissions advisor in a renowned Canadian school.",
-      "summaryweb": "",
-      "img": "src-boghosmouchlian",
-      "titleh2": "Boghos Mouchlian – Holder of a degree in Business Administration and Finance, Admissions Advisor",
-      "pdescription1": "With a master's degree in finance in France, Bachelor Boghos Mouchlian is currently pursuing higher studies in Canadian immigration at the University of Montreal.",
-      "pdescription2": "Bachelor Boghos Mouchlian is an expert in handling study permit applications, guiding future international students from the search for study programs to enrollment in the institution of their choice.",
-      "pdescription3": "",
-      "descriptionli1": "",
-      "descriptionli2": "",
-      "descriptionli3": " ",
-      "descriptionli4": "",
-      "descriptionli5": "",
-      "descriptionli6": ""
+      "professionalTitle": "Boghos Mouchlian – Holder of a degree in Business Administration and Finance, Admissions Advisor",
+      "biography": [
+        "With a master's degree in finance in France, Bachelor Boghos Mouchlian is currently pursuing higher studies in Canadian immigration at the University of Montreal.",
+        "Bachelor Boghos Mouchlian is an expert in handling study permit applications, guiding future international students from the search for study programs to enrollment in the institution of their choice."
+      ],
+      "credentials": []
     }
   },
-  "legalassistance": {
+  "legalAssistance": {
     "title": "Legal Assistance",
-    "ptext": "If you submitted your visa application without guidance or received improper advice, you run the risk of having your application denied, and often, depending on the severity of the mistake, you could even be temporarily banned from submitting any immigration applications. In such cases, our firm, MV Immigration Canada, is highly qualified and legally authorized to advise and represent you in these types of processes to remedy these errors.",
-    "h3text1": "I. Our advice would include:",
-    "li1": "Strategically improving your Immigration Profile;",
-    "li2": "Achieving a successful Immigration Profile;",
-    "li3": "Obtaining timely legal assistance;",
-    "li4": "Changing your study program;",
-    "li5": "Recovering lost status;",
-    "li6": "Among other timely recommendations;",
-    "h3text2": "II. I am in Canada and would like to",
-    "li7": "Renew or extend my tourist visa",
-    "li8": "Change my study program",
-    "li9": "Obtain Permanent Residency",
-    "li10": "Renew my Permanent Residency card",
-    "li11": "Obtain Canadian Citizenship",
-    "li12": "Obtain a Canadian Passport",
-    "li13": "Renew or extend my Study Permit.",
-    "h3text3": "Contact us and schedule your appointment to receive more information and timely and specialized advice."
+    "introduction": "If you submitted your visa application without guidance or received improper advice, you run the risk of having your application denied, and often, depending on the severity of the mistake, you could even be temporarily banned from submitting any immigration applications. In such cases, our firm, MV Immigration Canada, is highly qualified and legally authorized to advise and represent you in these types of processes to remedy these errors.",
+    "advice": {
+      "title": "I. Our advice would include:",
+      "items": [
+        "Strategically improving your Immigration Profile;",
+        "Achieving a successful Immigration Profile;",
+        "Obtaining timely legal assistance;",
+        "Changing your study program;",
+        "Recovering lost status;",
+        "Among other timely recommendations;"
+      ]
+    },
+    "inCanada": {
+      "title": "II. I am in Canada and would like to",
+      "items": [
+        "Renew or extend my tourist visa",
+        "Change my study program",
+        "Obtain Permanent Residency",
+        "Renew my Permanent Residency card",
+        "Obtain Canadian Citizenship",
+        "Obtain a Canadian Passport",
+        "Renew or extend my Study Permit."
+      ]
+    },
+    "callToAction": "Contact us and schedule your appointment to receive more information and timely and specialized advice."
   },
   "contact": {
     "title": "contact",
-    "text": "contact me using the following link"
-  }
+    "description": "contact me using the following link"
+  },
+  "footer": {}
 }
